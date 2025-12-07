@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.aptitude.app-mergeDebugResources-3:/layout/activity_quiz.xml",
+        "source": "com.aptitude.app-main-6:/layout/activity_quiz.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-mergeDebugResources-3:\\layout\\activity_concept.xml",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\layout\\activity_concept.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-mergeDebugResources-3:\\layout\\activity_category.xml",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\layout\\activity_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-mergeDebugResources-3:\\layout\\activity_quiz.xml",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\layout\\activity_quiz.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-mergeDebugResources-3:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-mergeDebugResources-3:\\layout\\item_result.xml",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\layout\\item_result.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-mergeDebugResources-3:\\layout\\item_category.xml",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\layout\\item_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-mergeDebugResources-3:\\layout\\activity_results.xml",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\layout\\activity_results.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-mergeDebugResources-3:\\layout\\activity_formula.xml",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\layout\\activity_formula.xml"
+    }
+]

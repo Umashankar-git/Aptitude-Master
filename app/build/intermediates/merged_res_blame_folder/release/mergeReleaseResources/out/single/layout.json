@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.aptitude.app-mergeReleaseResources-3:/layout/activity_results.xml",
+        "source": "com.aptitude.app-main-5:/layout/activity_results.xml"
+    },
+    {
+        "merged": "com.aptitude.app-mergeReleaseResources-3:/layout/activity_formula.xml",
+        "source": "com.aptitude.app-main-5:/layout/activity_formula.xml"
+    },
+    {
+        "merged": "com.aptitude.app-mergeReleaseResources-3:/layout/item_result.xml",
+        "source": "com.aptitude.app-main-5:/layout/item_result.xml"
+    },
+    {
+        "merged": "com.aptitude.app-mergeReleaseResources-3:/layout/activity_quiz.xml",
+        "source": "com.aptitude.app-main-5:/layout/activity_quiz.xml"
+    },
+    {
+        "merged": "com.aptitude.app-mergeReleaseResources-3:/layout/activity_concept.xml",
+        "source": "com.aptitude.app-main-5:/layout/activity_concept.xml"
+    },
+    {
+        "merged": "com.aptitude.app-mergeReleaseResources-3:/layout/activity_main.xml",
+        "source": "com.aptitude.app-main-5:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.aptitude.app-mergeReleaseResources-3:/layout/item_category.xml",
+        "source": "com.aptitude.app-main-5:/layout/item_category.xml"
+    },
+    {
+        "merged": "com.aptitude.app-mergeReleaseResources-3:/layout/activity_category.xml",
+        "source": "com.aptitude.app-main-5:/layout/activity_category.xml"
+    }
+]

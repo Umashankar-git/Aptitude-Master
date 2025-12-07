@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "com.aptitude.app-debug-4:/layout_activity_quiz.xml.flat",
+        "source": "com.aptitude.app-main-6:/layout/activity_quiz.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-debug-4:\\layout_activity_concept.xml.flat",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\layout\\activity_concept.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-debug-4:\\layout_activity_quiz.xml.flat",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\layout\\activity_quiz.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-debug-4:\\layout_item_category.xml.flat",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\layout\\item_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-debug-4:\\mipmap-anydpi-v26_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\mipmap-anydpi-v26\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-debug-4:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-debug-4:\\anim_fade_in.xml.flat",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\anim\\fade_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-debug-4:\\layout_activity_category.xml.flat",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\layout\\activity_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-debug-4:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-debug-4:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-debug-4:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-debug-4:\\layout_item_result.xml.flat",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\layout\\item_result.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-debug-4:\\layout_activity_results.xml.flat",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\layout\\activity_results.xml"
+    },
+    {
+        "merged": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-debug-4:\\layout_activity_formula.xml.flat",
+        "source": "C:\\Users\\plvpr\\.gradle\\daemon\\8.13\\com.aptitude.app-main-6:\\layout\\activity_formula.xml"
+    }
+]

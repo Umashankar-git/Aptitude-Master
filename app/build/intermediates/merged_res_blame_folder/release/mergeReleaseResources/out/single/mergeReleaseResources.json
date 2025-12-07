@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.aptitude.app-release-4:/layout_item_category.xml.flat",
+        "source": "com.aptitude.app-main-5:/layout/item_category.xml"
+    },
+    {
+        "merged": "com.aptitude.app-release-4:/layout_item_result.xml.flat",
+        "source": "com.aptitude.app-main-5:/layout/item_result.xml"
+    },
+    {
+        "merged": "com.aptitude.app-release-4:/layout_activity_formula.xml.flat",
+        "source": "com.aptitude.app-main-5:/layout/activity_formula.xml"
+    },
+    {
+        "merged": "com.aptitude.app-release-4:/mipmap-anydpi-v26_ic_launcher_foreground.xml.flat",
+        "source": "com.aptitude.app-main-5:/mipmap-anydpi-v26/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.aptitude.app-release-4:/layout_activity_concept.xml.flat",
+        "source": "com.aptitude.app-main-5:/layout/activity_concept.xml"
+    },
+    {
+        "merged": "com.aptitude.app-release-4:/layout_activity_main.xml.flat",
+        "source": "com.aptitude.app-main-5:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.aptitude.app-release-4:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.aptitude.app-main-5:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.aptitude.app-release-4:/layout_activity_results.xml.flat",
+        "source": "com.aptitude.app-main-5:/layout/activity_results.xml"
+    },
+    {
+        "merged": "com.aptitude.app-release-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.aptitude.app-main-5:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.aptitude.app-release-4:/layout_activity_quiz.xml.flat",
+        "source": "com.aptitude.app-main-5:/layout/activity_quiz.xml"
+    },
+    {
+        "merged": "com.aptitude.app-release-4:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.aptitude.app-main-5:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.aptitude.app-release-4:/anim_fade_in.xml.flat",
+        "source": "com.aptitude.app-main-5:/anim/fade_in.xml"
+    },
+    {
+        "merged": "com.aptitude.app-release-4:/layout_activity_category.xml.flat",
+        "source": "com.aptitude.app-main-5:/layout/activity_category.xml"
+    }
+]
